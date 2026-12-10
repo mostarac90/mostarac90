@@ -8,7 +8,7 @@
 <rect x="1" y="1" width="838" height="328" rx="18" fill="url(#dots)"/>
 <circle cx="40" cy="42" r="9" fill="#D7263D"/><circle cx="40" cy="42" r="4.0" fill="#FFFFFF"/>
 <text x="58" y="50" font-family="'Segoe UI', 'Helvetica Neue', Ubuntu, Arial, sans-serif" font-weight="800" font-size="24" fill="#F1F3EE">Trail log</text>
-<text x="810" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#9AA8B8">GitHub activity · redrawn every night · 9 Dec 2026</text>
+<text x="810" y="48" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5" fill="#9AA8B8">GitHub activity · redrawn every night · 10 Dec 2026</text>
 <rect x="34" y="85" width="180" height="124" rx="12" fill="#1B4231"/>
 <rect x="30" y="80" width="180" height="124" rx="12" fill="#2F6B4F" stroke="#111923" stroke-opacity=".35" stroke-width="1.5"/>
 <g transform="translate(176,98)"><path d="M1 3L6 1L12 3L17 1V15L12 17L6 15L1 17Z" fill="none" stroke="#CDA86E" stroke-width="1.8" stroke-linejoin="round"/><path d="M6 1V15M12 3V17" stroke="#CDA86E" stroke-width="1.5"/></g>
